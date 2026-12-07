@@ -159,7 +159,7 @@ test.describe('Punch Card Submission Automation', () => {
     // Check for and handle any system announcements
     await handleAnnouncementIfPresent(page);
 
-    await expect(page.getByRole('heading', { name: 'News Posts' })).toBeVisible({ timeout: 5000 });
+    await expect(page.locator('#newsPosts')).toBeVisible({ timeout: 5000 });
     console.log('✓ Login successful!');
 
     // Step 2: Process each date with two time slots per day
